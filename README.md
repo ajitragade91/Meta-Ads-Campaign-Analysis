@@ -73,7 +73,8 @@ Includes dynamic metric selection and filters for:
 
 ## Dashboard Preview
 
-<img width="1262" height="727" alt="image" src="https://github.com/user-attachments/assets/7ecfc893-3596-473d-ac51-1ddcde470921" />
+<img width="1262" height="732" alt="Screenshot 2026-12-19 150927" src="https://github.com/user-attachments/assets/a22fb7d7-9592-4c46-8d6e-4fb2fefbb2d3" />
+
 
 
 ## Project Files
